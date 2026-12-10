@@ -16,7 +16,7 @@
 
 <table>
 <tr>
-<td valign="top"><img src="./avi-ascii.svg" width="370" alt="ascii self-portrait" /></td>
+<td valign="top"><img src="./avi-ascii.svg" width="370" alt="colour ASCII: arms wide on a ride, red helmet, Himalayan peaks" /></td>
 <td valign="top"><img src="./info-card.svg" width="490" alt="neofetch info card" /></td>
 </tr>
 </table>
