@@ -119,6 +119,19 @@ Open source is where a lot of my energy goes — **LFX Mentee** with the Linux F
 
 <br>
 
+<h3 align="center"><code>mantej@github ~ $ cargo install --list</code> 🦀</h3>
+
+<div align="center">
+
+| Crate | What it does | |
+| :--- | :--- | :---: |
+| [**madhava-cli**](https://github.com/this-is-not-a-dev/madhava-cli) | Native terminal client for MADHAVA: streaming chat, `review`, `explain`, `commit` messages, `<think>` splitting | [![CI](https://github.com/this-is-not-a-dev/madhava-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/this-is-not-a-dev/madhava-cli/actions) |
+| [**indie-torrent-core**](https://github.com/this-is-not-a-dev/indie-torrent-core) | P2P engine for Indie Torrent: SHA-256 pieces, Merkle roots, swarm downloads that survive lying peers | [![CI](https://github.com/this-is-not-a-dev/indie-torrent-core/actions/workflows/ci.yml/badge.svg)](https://github.com/this-is-not-a-dev/indie-torrent-core/actions) |
+| [**gh-contrib**](https://github.com/this-is-not-a-dev/gh-contrib) | Any GitHub calendar as a terminal heatmap, JSON, or the animated SVG at the top of this page | [![CI](https://github.com/this-is-not-a-dev/gh-contrib/actions/workflows/ci.yml/badge.svg)](https://github.com/this-is-not-a-dev/gh-contrib/actions) |
+| [**profile-forge**](./src) | This README's generator: heatmap, blog feed, languages card, stack, race footer, ASCII portrait | ✅ |
+
+</div>
+
 <h3 align="center"><code>mantej@github ~ $ git log --career --oneline</code></h3>
 
 | When | Where | Role |

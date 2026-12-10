@@ -7,8 +7,8 @@ publish = false
 
 [dependencies]
 chrono = { version = "0.4", default-features = false, features = ["clock"] }
+gh-contrib = { git = "https://github.com/this-is-not-a-dev/gh-contrib", version = "0.1.0" }
 image = { version = "0.25", default-features = false, features = ["png"] }
-scraper = "0.20"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 ureq = "3"
