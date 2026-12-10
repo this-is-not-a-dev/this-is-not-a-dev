@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=6AD3FF&center=true&vCenter=true&width=700&lines=The+fuck+you+trying+to+find+here%3F;this-is-not-a-dev.+(it+is.);Full-stack+AI+%C2%B7+Web3+%C2%B7+Founder+%40+Indie+Hub" alt="intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=6AD3FF&center=true&vCenter=true&width=700&lines=The+fuck+you+trying+to+find+here%3F;this-is-not-a-dev.+(it+is.);Full-stack+AI+%C2%B7+Web3+%C2%B7+Rust+%C2%B7+Founder+%40+Indie+Hub" alt="intro" />
 
-<sub><code>formerly @Drago-03</code> &nbsp;·&nbsp; <img src="https://komarev.com/ghpvc/?username=this-is-not-a-dev&style=flat-square&color=6AD3FF&label=profile+views" alt="profile views" /></sub>
+<sub><code>formerly @Drago-03</code> &nbsp;·&nbsp; <img src="https://komarev.com/ghpvc/?username=this-is-not-a-dev&style=flat-square&color=6AD3FF&label=profile+views" alt="profile views" /> &nbsp;·&nbsp; <a href="./src"><img src="https://img.shields.io/badge/profile_built_with-Rust_🦀-dea584?style=flat-square&logo=rust&logoColor=white" alt="built with Rust" /></a></sub>
 
 <br><br>
 
@@ -25,6 +25,38 @@
 
 <br>
 
+<h3 align="center"><code>mantej@github ~ $ cat src/me.rs</code></h3>
+
+```rust
+pub struct Mantej {
+    pronouns: [&'static str; 2],
+    location: &'static str,
+    role: &'static str,
+    founder_of: &'static str,
+    focus: &'static [&'static str],
+    off_keyboard: &'static [&'static str],
+}
+
+impl Mantej {
+    pub const fn new() -> Self {
+        Self {
+            pronouns: ["he", "him"],
+            location: "Chandigarh, India",
+            role: "Full-Stack Blockchain & AI Developer",
+            founder_of: "Indie Hub",
+            focus: &["RAG systems", "Agentic AI", "GenAI", "Web3", "Rust tooling", "Cybersecurity"],
+            off_keyboard: &["Track Marshal @ Buddh International Circuit", "ECUs & custom builds", "Tech writing"],
+        }
+    }
+
+    pub fn fun_fact(&self) -> &str { "I can talk about cars and code all day." }
+
+    pub fn daily_loop(&self) -> impl Iterator<Item = &str> {
+        ["code", "debug", "coffee", "sleep"].into_iter().cycle()
+    }
+}
+```
+
 <h3 align="center"><code>mantej@github ~ $ cat about.md</code></h3>
 
 I'm a full-stack **Blockchain & AI developer** and the founder of **Indie Hub**, where I build intelligent systems that turn hard problems into shipped products. My work lives at the intersection of **AI, Web3, and clean engineering** — RAG-based document assistants, AI model marketplaces, creative studios, and the backend architectures that hold them together.
@@ -45,7 +77,7 @@ I'm a full-stack **Blockchain & AI developer** and the founder of **Indie Hub**,
 | **Prastut-AI** | Multi-modal attendance & surveillance (computer vision) |
 | **ProjectAtlas** | Enterprise analytics & navigation for VS Code (built during my diploma) |
 
-I work fluently across **Python, Flask, REST APIs, Next.js and database design**, and go deep on **Retrieval-Augmented Generation and NLP** to bring intelligent automation into document-heavy and legal domains. Hands-on with **Microsoft Security Copilot, Azure AI Foundry, and GitHub Copilot**. 3× hackathon winner & 2× runner-up across 20+ national and 10+ global hackathons, with 10+ Top-10 finishes.
+I work fluently across **Python, Rust, Flask, REST APIs, Next.js and database design**, and go deep on **Retrieval-Augmented Generation and NLP** to bring intelligent automation into document-heavy and legal domains. Hands-on with **Microsoft Security Copilot, Azure AI Foundry, and GitHub Copilot**. 3× hackathon winner & 2× runner-up across 20+ national and 10+ global hackathons, with 10+ Top-10 finishes.
 
 Open source is where a lot of my energy goes — **LFX Mentee** with the Linux Foundation, project admin across **SWoC & GSSoC**, building and leading developer communities. There's an engineering side that predates the code too: I'm a **Track Marshal at Buddh International Circuit** and spent years on custom automotive builds, ECUs and sensors. Motorsport precision + software is why I think of myself as a bit of a polymath — I like building things that move, whether they're made of code or steel.
 
@@ -55,11 +87,34 @@ Open source is where a lot of my energy goes — **LFX Mentee** with the Linux F
 
 <br>
 
+<h3 align="center"><code>mantej@github ~ $ ls ~/blog --latest</code></h3>
+
+<!-- BLOG-POST-LIST:START -->
+| 📅 | Post | ⏱ |
+| :--- | :--- | :--- |
+| `2025-11-18` | [The Silent Backdoor: How One Hacked IoT Device Owns Your Entire Network 🔓](https://www.mantej.in/blog/iot_lateral_movement_defense_guide) | 22 min read |
+| `2025-09-13` | [Gemini Nano: The Browser AI That Actually Matters](https://www.mantej.in/blog/gemini-nano-banana-complete-guide) | 4 min read |
+| `2025-08-20` | [Cipher AI Memory Layer: Revolutionary Architecture for Coding Agents](https://www.mantej.in/blog/cipher-ai-memory-layer-deep-dive) | 12 min read |
+| `2025-08-08` | [GPT-5 for Developers: A Complete Practical Guide](https://www.mantej.in/blog/gpt-5-for-developers) | 24 min read |
+| `2025-07-28` | [Git vs GitHub: The Complete Developer's Guide with Copilot & VS Code](https://www.mantej.in/blog/git-vs-github-copilot-vscode-guide) | 12 min read |
+<!-- BLOG-POST-LIST:END -->
+
+<p align="center">
+<a href="./BLOG.md"><img src="https://img.shields.io/badge/All_posts-BLOG.md-6AD3FF?style=for-the-badge&logo=markdown&logoColor=white" alt="all posts" /></a>
+<a href="https://www.mantej.in/blog"><img src="https://img.shields.io/badge/mantej.in-%2Fblog-6AD3FF?style=for-the-badge&logo=vercel&logoColor=white" alt="blog" /></a>
+<a href="https://www.mantej.in/newsletter"><img src="https://img.shields.io/badge/Newsletter-Subscribe-39d353?style=for-the-badge&logo=substack&logoColor=white" alt="newsletter" /></a>
+<a href="https://www.linkedin.com/in/mantej-singh-arora/"><img src="https://img.shields.io/badge/Also_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
+
 <div align="center">
 
 <h3><code>mantej@github ~ $ cat stack.txt</code></h3>
 
 <img src="./stack.svg" width="860" alt="Tech stack" />
+
+<br><br>
+
+<img src="./langs.svg" width="860" alt="Top languages across my repos" />
 
 <br>
 
@@ -77,7 +132,51 @@ Open source is where a lot of my energy goes — **LFX Mentee** with the Linux F
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=this-is-not-a-dev&theme=tokyonight&hide_border=true&background=0d1117&ring=6AD3FF&fire=DC0000&currStreakLabel=6AD3FF" alt="streak stats" />
 
+<br><br>
+
+<img src="https://raw.githubusercontent.com/this-is-not-a-dev/this-is-not-a-dev/output/snake.svg" width="860" alt="snake eating my contribution graph" />
+
+</div>
+
+<details>
+<summary><b>⏱ Coding metrics (WakaTime, auto-updated daily)</b></summary>
 <br>
+
+<!--START_SECTION:waka-->
+![Code Time](http://img.shields.io/badge/Code%20Time-221%20hrs%2021%20mins-blue?style=flat)
+
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-58.07%20million%20lines%20of%20code-blue?style=flat)
+
+**I'm an Early 🐤** 
+
+```text
+🌞 Morning                5271 commits        ███████████░░░░░░░░░░░░░░   43.63 % 
+🌆 Daytime                3480 commits        ███████░░░░░░░░░░░░░░░░░░   28.81 % 
+🌃 Evening                2213 commits        █████░░░░░░░░░░░░░░░░░░░░   18.32 % 
+🌙 Night                  1116 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.24 % 
+```
+📅 **I'm Most Productive on Sunday** 
+
+```text
+Monday                   1780 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.74 % 
+Tuesday                  929 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 % 
+Wednesday                1550 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.83 % 
+Thursday                 830 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.87 % 
+Friday                   856 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.09 % 
+Saturday                 1179 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.76 % 
+Sunday                   4956 commits        ██████████░░░░░░░░░░░░░░░   41.03 % 
+```
+
+**Timeline**
+
+![Lines of Code chart](https://raw.githubusercontent.com/this-is-not-a-dev/this-is-not-a-dev/main/assets/bar_graph.png)
+
+ Last Updated on 22/07/2026 20:22:16 UTC
+<!--END_SECTION:waka-->
+
+</details>
+
+<div align="center">
 
 <h3><code>mantej@github ~ $ ./links.sh</code></h3>
 
@@ -87,6 +186,7 @@ Open source is where a lot of my energy goes — **LFX Mentee** with the Linux F
 [![Indie Hub](https://img.shields.io/badge/Indie_Hub-indiehub.co.in-6AD3FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.indiehub.co.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mantej-singh-arora/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/_gear_head_03_)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@dragoo0)
 [![Email](https://img.shields.io/badge/Email-contact@mantej.in-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@mantej.in)
 
 <br>
@@ -100,7 +200,7 @@ OSS / personal: contact@mantej.in · mantejarora@gmail.com&nbsp;&nbsp;&nbsp;|&nb
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3500&pause=1000&color=6AD3FF&center=true&vCenter=true&width=600&lines=Always+building%2C+always+racing.+%F0%9F%8F%8E%EF%B8%8F;Let's+build+something+meaningful+at+the+edge+of+AI." alt="closing line" />
 
-<sub><code>mantej@github ~ $ exit</code></sub>
+<sub><code>mantej@github ~ $ exit</code> &nbsp;·&nbsp; every SVG here is generated by <a href="./src">Rust</a> and refreshed by GitHub Actions</sub>
 
 <br>
 
