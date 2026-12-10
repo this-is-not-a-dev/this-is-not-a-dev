@@ -28,7 +28,7 @@
     <text x="24" y="203" font-size="14" xml:space="preserve"><tspan fill="#39d353" font-weight="600">Focus    : </tspan><tspan fill="#c9d1d9">RAG &#183; GenAI &#183; Agentic AI</tspan></text>
   </g>
   <g class="row" style="animation-delay:0.85s">
-    <text x="116" y="235" font-size="14" xml:space="preserve" fill="#c9d1d9">Web3 &#183; Rust &#183; LLMs</text>
+    <text x="116" y="235" font-size="14" xml:space="preserve" fill="#c9d1d9">Web3 &#183; Blockchain &#183; Rust &#183; LLMs</text>
   </g>
   <g class="row" style="animation-delay:0.97s">
     <text x="24" y="267" font-size="14" xml:space="preserve"><tspan fill="#39d353" font-weight="600">Uptime   : </tspan><tspan fill="#c9d1d9">Always building</tspan></text>

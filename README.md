@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=6AD3FF&center=true&vCenter=true&width=700&lines=The+fuck+you+trying+to+find+here%3F;this-is-not-a-dev.+(it+is.);Full-stack+AI+%C2%B7+Web3+%C2%B7+Rust+%C2%B7+Founder+%40+Indie+Hub" alt="intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=6AD3FF&center=true&vCenter=true&width=700&lines=The+fuck+you+trying+to+find+here%3F;this-is-not-a-dev.+(it+is.);Full-stack+AI+%C2%B7+Web3+%C2%B7+Blockchain+%C2%B7+Rust+%C2%B7+Founder+%40+Indie+Hub" alt="intro" />
 
 <sub><code>formerly @Drago-03</code> &nbsp;·&nbsp; <img src="https://komarev.com/ghpvc/?username=this-is-not-a-dev&style=flat-square&color=6AD3FF&label=profile+views" alt="profile views" /> &nbsp;·&nbsp; <a href="./src"><img src="https://img.shields.io/badge/profile_built_with-Rust_🦀-dea584?style=flat-square&logo=rust&logoColor=white" alt="built with Rust" /></a></sub>
 
@@ -28,33 +28,58 @@
 <h3 align="center"><code>mantej@github ~ $ cat src/me.rs</code></h3>
 
 ```rust
+type List = &'static [&'static str];
+
+pub struct Education { background: &'static str, current_pursuit: &'static str }
+pub struct Passions { technical: List, automotive: List, personal: List }
+
 pub struct Mantej {
     pronouns: [&'static str; 2],
     location: &'static str,
-    role: &'static str,
+    title: &'static str,
     founder_of: &'static str,
-    focus: &'static [&'static str],
-    off_keyboard: &'static [&'static str],
+    education: Education,
+    languages: List,
+    current_focus: List,
+    passions: Passions,
 }
 
 impl Mantej {
     pub const fn new() -> Self {
         Self {
-            pronouns: ["he", "him"],
-            location: "Chandigarh, India",
-            role: "Full-Stack Blockchain & AI Developer",
+            pronouns: ["He", "Him"],
+            location: "India",
+            title: "Full Stack Blockchain & AI Developer",
             founder_of: "Indie Hub",
-            focus: &["RAG systems", "Agentic AI", "GenAI", "Web3", "Rust tooling", "Cybersecurity"],
-            off_keyboard: &["Track Marshal @ Buddh International Circuit", "ECUs & custom builds", "Tech writing"],
+            education: Education {
+                background: "Dropped out Automobile Engineer",
+                current_pursuit: "Self-taught Blockchain and AI Developer and learning cybersecurity tools",
+            },
+            languages: &["Python", "Rust", "TypeScript", "JavaScript", "Solidity", "C++", "Java"],
+            current_focus: &[
+                "RAG Systems", "GenAI Projects", "Agentic AI Projects", "Blockchain Based Projects",
+                "Backend Services Development", "Cybersecurity Tools", "Rust Tooling",
+            ],
+            passions: Passions {
+                technical: &[
+                    "RAG Systems", "Agentic AI", "Generative AI", "Machine Learning", "Linux",
+                    "System Architecture", "Cloud Computing", "Internet of Things", "Web3 & Blockchain", "Rust",
+                ],
+                automotive: &["Racing", "Car Mechanics", "New Technologies", "Modifications"],
+                personal: &["Travel", "Technical Writing", "Problem Solving", "Documentations"],
+            },
         }
     }
 
-    pub fn fun_fact(&self) -> &str { "I can talk about cars and code all day." }
+    pub fn get_fun_fact(&self) -> &str { "I can talk about cars and code all day!" }
 
-    pub fn daily_loop(&self) -> impl Iterator<Item = &str> {
-        ["code", "debug", "coffee", "sleep"].into_iter().cycle()
+    pub fn daily_routine(&self) -> impl Iterator<Item = &str> {
+        ["Code", "Debug", "Coffee", "Sleep", "Repeat"].into_iter().cycle()
     }
 }
+
+// Creating Mantej instance
+let me = Mantej::new();
 ```
 
 <h3 align="center"><code>mantej@github ~ $ cat about.md</code></h3>
