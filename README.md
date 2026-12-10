@@ -42,6 +42,7 @@ pub struct Mantej {
     languages: List,
     current_focus: List,
     passions: Passions,
+    garage: List,
 }
 
 impl Mantej {
@@ -55,7 +56,7 @@ impl Mantej {
                 background: "Dropped out Automobile Engineer",
                 current_pursuit: "Self-taught Blockchain and AI Developer and learning cybersecurity tools",
             },
-            languages: &["Python", "Rust", "TypeScript", "JavaScript", "Solidity", "C++", "Java"],
+            languages: &["Python", "Rust", "TypeScript", "JavaScript", "Solidity", "C++", "Java", "SQL"],
             current_focus: &[
                 "RAG Systems", "GenAI Projects", "Agentic AI Projects", "Blockchain Based Projects",
                 "Backend Services Development", "Cybersecurity Tools", "Rust Tooling",
@@ -68,6 +69,12 @@ impl Mantej {
                 automotive: &["Racing", "Car Mechanics", "New Technologies", "Modifications"],
                 personal: &["Travel", "Technical Writing", "Problem Solving", "Documentations"],
             },
+            garage: &[
+                "Track Marshal @ Buddh International Circuit (2023 – now)",
+                "Toyota ECUs, sensors & diagnostics @ Galaxy Toyota",
+                "Handmade bike frames, custom mods & classic restorations @ DSP Modifications",
+                "Regional ops for hybrid & motorsport engineers @ ISIEINDIA",
+            ],
         }
     }
 
@@ -108,7 +115,53 @@ Open source is where a lot of my energy goes — **LFX Mentee** with the Linux F
 
 **Always building, always learning.** If you're working on something meaningful at the edge of AI, let's talk.
 
-<sub>Diploma in CS · B.Tech Automobile Engineering · B.Tech CS</sub>
+<sub>Diploma in CS (Thapar Institute) · B.Tech Automobile Engineering (Chandigarh University) · B.Tech CS (IKGPTU)</sub>
+
+<br>
+
+<h3 align="center"><code>mantej@github ~ $ git log --career --oneline</code></h3>
+
+| When | Where | Role |
+| :--- | :--- | :--- |
+| `2025 – now` | **Indie Hub** | Founder — MADHAVA LLMs, MERAKI, ShipLabs |
+| `2025 – 2026` | **The Linux Foundation** | LFX Mentee · Open Source Contributor (CLI utilities, backend modules, FOSS compliance) |
+| `2025 – 2026` | **Devnovate** | Senior Principal Software Engineer |
+| `2025 – 2026` | **theDevArmy** | Backend Systems Developer |
+| `2025 – 2026` | **HackwithIndia** | Chapter Supervisor · Community Partner Lead · Discord Team Lead |
+| `2025 – 2026` | **SWoC · Elite Coders · GSSoC · Open Source Connect** | Project Administrator (Comicraft, Neural-Nexus) |
+| `2025` | **IEEE** | Regional Technical Advisor |
+| `2022` | **NIIT** | Summer Intern — Python, ML, OOP (rated *Excellent*) |
+
+<h3 align="center"><code>mantej@github ~ $ cat ~/garage/achievements.md</code> 🏁</h3>
+
+| When | Where | What |
+| :--- | :--- | :--- |
+| `2023 – now` | **Buddh International Circuit** | 🏎️ Track Marshal at India's premier F1-grade circuit — live safety, incident response, split-second calls |
+| `2023 – 2025` | **ISIEINDIA · Charging Careers** | ⚡ Regional ops for the body training India's next hybrid & motorsport engineers |
+| `2024` | **Galaxy Toyota** | 🔧 Workshop trainee — Toyota ECUs, sensors, diagnostic software, maintenance & repairs |
+| `2022 – 2023` | **DSP Modifications** | 🛠️ Assistant Engineer — handmade bike frames, custom car mods, full repaints, classic restorations |
+| — | **Chandigarh University** | 🎓 B.Tech Automobile Engineering |
+
+<details>
+<summary><b>📜 Certifications (Microsoft · Google Cloud · LinkedIn Learning)</b></summary>
+<br>
+
+| Issuer | Certification |
+| :--- | :--- |
+| Google Cloud | Professional Cloud Architect |
+| Microsoft | Develop a RAG-based solution with your own data using Azure AI Foundry |
+| Microsoft | Microsoft Security Copilot — core features |
+| Microsoft | Fundamentals of Azure AI Services · AI Concepts · Machine Learning · Computer Vision |
+| Microsoft | GitHub Copilot — unit tests · management & customization |
+| Google Cloud | Build Real World AI Applications with Gemini and Imagen |
+| Google Cloud | Prompt Design in Vertex AI · Encoder-Decoder Architecture |
+| Google Cloud | Intro to LLMs · Generative AI · Responsible AI · Image Generation & Diffusion Models |
+| Google | Bring AI to Work Workshop |
+| LinkedIn Learning | Technology and Design |
+
+<sub>Full list on <a href="https://www.mantej.in/certifications">mantej.in/certifications</a> · career history on <a href="https://www.linkedin.com/in/mantej-singh-arora/">LinkedIn</a></sub>
+
+</details>
 
 <br>
 

@@ -31,7 +31,7 @@ const CATEGORIES: [(&str, &str, &[Item]); 6] = [
         ("Ethers.js", Some("ethers")), ("IPFS", Some("ipfs")), ("MetaMask", None), ("Monad", None),
     ]),
     ("Data / Infra", "#a371f7", &[
-        ("Supabase", Some("supabase")), ("MongoDB", Some("mongodb")), ("PostgreSQL", Some("postgresql")),
+        ("SQL", None), ("Supabase", Some("supabase")), ("MongoDB", Some("mongodb")), ("PostgreSQL", Some("postgresql")),
         ("Firebase", Some("firebase")), ("Redis", Some("redis")), ("Stripe", Some("stripe")),
     ]),
     ("Cloud / DevOps / Tools", "#f0a020", &[
