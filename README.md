@@ -184,11 +184,11 @@ Open source is where a lot of my energy goes — **LFX Mentee** with the Linux F
 <!-- BLOG-POST-LIST:START -->
 | 📅 | Post | ⏱ |
 | :--- | :--- | :--- |
+| `2026-12-10` | [Laravel Rust Is 18x Faster. That's Not the Interesting Part.](https://www.mantej.in/blog/laravel-rust-18x-ai-written-code) | 5 min read |
 | `2025-11-18` | [The Silent Backdoor: How One Hacked IoT Device Owns Your Entire Network 🔓](https://www.mantej.in/blog/iot_lateral_movement_defense_guide) | 22 min read |
 | `2025-09-13` | [Gemini Nano: The Browser AI That Actually Matters](https://www.mantej.in/blog/gemini-nano-banana-complete-guide) | 4 min read |
 | `2025-08-20` | [Cipher AI Memory Layer: Revolutionary Architecture for Coding Agents](https://www.mantej.in/blog/cipher-ai-memory-layer-deep-dive) | 12 min read |
 | `2025-08-08` | [GPT-5 for Developers: A Complete Practical Guide](https://www.mantej.in/blog/gpt-5-for-developers) | 24 min read |
-| `2025-07-28` | [Git vs GitHub: The Complete Developer's Guide with Copilot & VS Code](https://www.mantej.in/blog/git-vs-github-copilot-vscode-guide) | 12 min read |
 <!-- BLOG-POST-LIST:END -->
 
 <p align="center">

@@ -2,7 +2,7 @@
 
 <h3><code>mantej@github ~ $ ls ~/blog</code></h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=900&color=6AD3FF&center=true&vCenter=true&width=600&lines=Writing+about+AI%2C+security+%26+dev+tooling;13+posts+and+counting" alt="blog" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=900&color=6AD3FF&center=true&vCenter=true&width=600&lines=Writing+about+AI%2C+security+%26+dev+tooling;14+posts+and+counting" alt="blog" />
 
 [![Blog](https://img.shields.io/badge/Read_on-mantej.in%2Fblog-6AD3FF?style=for-the-badge&logo=vercel&logoColor=white)](https://www.mantej.in/blog)
 [![Newsletter](https://img.shields.io/badge/Newsletter-Subscribe-39d353?style=for-the-badge&logo=substack&logoColor=white)](https://www.mantej.in/newsletter)
@@ -20,6 +20,12 @@
 > A field manual on IoT-to-network lateral movement — the attack path, the botnets weaponizing it, and a zero-trust blueprint to contain the blast radius.
 
 ## 📚 All posts
+
+### 2026
+
+- **[Laravel Rust Is 18x Faster. That's Not the Interesting Part.](https://www.mantej.in/blog/laravel-rust-18x-ai-written-code)** — <sub>2026-12-10 · 5 min read</sub>  
+  Laravel just shipped a Rust version of itself with 18x the throughput of PHP. The benchmark is wild, but the real story is the bet on AI-written code. 🦀  
+  `PHP` `Laravel` `Rust` `Web Development` `Backend` `AI`
 
 ### 2025
 
