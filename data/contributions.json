@@ -4,43 +4,8 @@
     "date": "2026-06-10",
     "level": 4
   },
-  "current_streak": 17,
+  "current_streak": 18,
   "days": [
-    {
-      "count": 0,
-      "date": "2025-12-21",
-      "level": 0
-    },
-    {
-      "count": 3,
-      "date": "2025-12-22",
-      "level": 1
-    },
-    {
-      "count": 0,
-      "date": "2025-12-23",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-12-24",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-12-25",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-12-26",
-      "level": 0
-    },
-    {
-      "count": 18,
-      "date": "2025-12-27",
-      "level": 1
-    },
     {
       "count": 0,
       "date": "2025-12-28",
@@ -82,7 +47,7 @@
       "level": 1
     },
     {
-      "count": 6,
+      "count": 5,
       "date": "2026-01-05",
       "level": 1
     },
@@ -92,7 +57,7 @@
       "level": 1
     },
     {
-      "count": 3,
+      "count": 4,
       "date": "2026-01-07",
       "level": 1
     },
@@ -102,12 +67,12 @@
       "level": 1
     },
     {
-      "count": 3,
+      "count": 2,
       "date": "2026-01-09",
       "level": 1
     },
     {
-      "count": 2,
+      "count": 3,
       "date": "2026-01-10",
       "level": 1
     },
@@ -147,12 +112,12 @@
       "level": 1
     },
     {
-      "count": 5,
+      "count": 4,
       "date": "2026-01-18",
       "level": 1
     },
     {
-      "count": 2,
+      "count": 3,
       "date": "2026-01-19",
       "level": 1
     },
@@ -167,12 +132,12 @@
       "level": 1
     },
     {
-      "count": 5,
+      "count": 3,
       "date": "2026-01-22",
       "level": 1
     },
     {
-      "count": 1,
+      "count": 3,
       "date": "2026-01-23",
       "level": 1
     },
@@ -182,32 +147,32 @@
       "level": 1
     },
     {
-      "count": 13,
+      "count": 12,
       "date": "2026-01-25",
       "level": 1
     },
     {
-      "count": 9,
+      "count": 7,
       "date": "2026-01-26",
       "level": 1
     },
     {
-      "count": 12,
+      "count": 13,
       "date": "2026-01-27",
       "level": 1
     },
     {
-      "count": 7,
+      "count": 9,
       "date": "2026-01-28",
       "level": 1
     },
     {
-      "count": 4,
+      "count": 3,
       "date": "2026-01-29",
       "level": 1
     },
     {
-      "count": 4,
+      "count": 5,
       "date": "2026-01-30",
       "level": 1
     },
@@ -217,12 +182,12 @@
       "level": 0
     },
     {
-      "count": 7,
+      "count": 3,
       "date": "2026-02-01",
       "level": 1
     },
     {
-      "count": 4,
+      "count": 8,
       "date": "2026-02-02",
       "level": 1
     },
@@ -282,12 +247,12 @@
       "level": 1
     },
     {
-      "count": 3,
+      "count": 0,
       "date": "2026-02-14",
-      "level": 1
+      "level": 0
     },
     {
-      "count": 10,
+      "count": 13,
       "date": "2026-02-15",
       "level": 1
     },
@@ -327,12 +292,12 @@
       "level": 1
     },
     {
-      "count": 11,
+      "count": 10,
       "date": "2026-02-23",
       "level": 1
     },
     {
-      "count": 15,
+      "count": 16,
       "date": "2026-02-24",
       "level": 1
     },
@@ -912,12 +877,12 @@
       "level": 0
     },
     {
-      "count": 3,
+      "count": 2,
       "date": "2026-06-20",
       "level": 1
     },
     {
-      "count": 5,
+      "count": 6,
       "date": "2026-06-21",
       "level": 1
     },
@@ -1857,15 +1822,20 @@
       "level": 1
     },
     {
-      "count": 2,
+      "count": 3,
       "date": "2026-12-26",
+      "level": 1
+    },
+    {
+      "count": 4,
+      "date": "2026-12-27",
       "level": 1
     }
   ],
-  "generated_at": "2026-12-26",
+  "generated_at": "2026-12-27",
   "longest_streak": 97,
   "monthly_totals": {
-    "2025-12": 26,
+    "2025-12": 5,
     "2026-01": 124,
     "2026-02": 187,
     "2026-03": 186,
@@ -1877,8 +1847,8 @@
     "2026-09": 132,
     "2026-10": 227,
     "2026-11": 31,
-    "2026-12": 79
+    "2026-12": 84
   },
-  "total": 2155,
+  "total": 2160,
   "username": "this-is-not-a-dev"
 }
